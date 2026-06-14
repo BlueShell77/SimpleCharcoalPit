@@ -1,0 +1,15 @@
+{
+  "itemGroup.simplecharcoalpit": "Simple Charcoal Pit",
+
+  "block.simplecharcoalpit.charcoal_block": "Block of Charcoal",
+  "block.simplecharcoalpit.charcoal_pile": "Charcoal Pile",
+  "block.simplecharcoalpit.charring_log": "Charring Log",
+
+  "simplecharcoalpit.configuration.title": "Simple Charcoal Pit Configs",
+  "simplecharcoalpit.configuration.section.simplecharcoalpit.common.toml": "Simple Charcoal Pit Configs",
+  "simplecharcoalpit.configuration.section.simplecharcoalpit.common.toml.title": "Simple Charcoal Pit Configs",
+  "simplecharcoalpit.configuration.charringTime": "Base Charring Time (ticks)",
+  "simplecharcoalpit.configuration.charringTimePerLog": "Charring Time Per Log (ticks)",
+  "simplecharcoalpit.configuration.burnoutTime": "Burnout Time (ticks)",
+  "simplecharcoalpit.configuration.requireSturdyCover": "Require Sturdy Cover"
+}

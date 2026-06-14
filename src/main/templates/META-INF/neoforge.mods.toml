@@ -1,0 +1,45 @@
+# The mod loader type to load - for regular FML @Mod mods it should be javafml.
+modLoader="javafml"
+# A version range to match for said mod loader - for regular FML @Mod it will be the FML version.
+loaderVersion="${loader_version_range}"
+# The license for this mod. SPDX identifiers are encouraged: https://spdx.org/licenses/
+license="${mod_license}"
+# A URL to refer people to when problems occur with this mod.
+issueTrackerURL="https://github.com/BlueShell77/SimpleCharcoalPit/issues"
+
+[[mods]]
+# The modid of the mod.
+modId="${mod_id}"
+# The version number of the mod.
+version="${mod_version}"
+# A display name for the mod.
+displayName="${mod_name}"
+# The authors of the mod, displayed in the mod list.
+authors="${mod_authors}"
+# A URL for the "homepage" for this mod, displayed in the mod UI.
+displayURL="https://github.com/BlueShell77/SimpleCharcoalPit"
+# A file name (in the root of the mod JAR) containing a logo for display.
+logoFile="icon.png"
+# The description text for the mod (multi line!).
+description='''${mod_description}
+
+Stack logs into a tightly packed pit, bury them under non-flammable blocks, and
+light the pile with flint and steel. Once the pit is fully sealed it smolders,
+venting smoke from the top, and slowly turns the logs into charcoal.
+'''
+
+# A dependency on NeoForge.
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+# A dependency on Minecraft.
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
